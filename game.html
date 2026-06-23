@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive - BMI Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="game.html" class="active">Interactive</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>BMI Calculator</h1>
+            <p>Calculate your Body Mass Index</p>
+        </section>
+
+        <section class="game-section">
+            <div class="calculator-card">
+                <div class="calc-inputs">
+                    <div class="form-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" placeholder="e.g. 65" min="1" max="500">
+                    </div>
+                    <div class="form-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" placeholder="e.g. 170" min="1" max="300">
+                    </div>
+                    <button class="btn" onclick="calculateBMI()">Calculate BMI</button>
+                    <button class="btn btn-secondary" onclick="resetBMI()">Reset</button>
+                </div>
+                <div class="calc-result" id="bmiResult">
+                    <div class="bmi-value" id="bmiValue">--</div>
+                    <div class="bmi-category" id="bmiCategory">Enter your details</div>
+                </div>
+                <div class="bmi-scale">
+                    <div class="scale-bar">
+                        <span class="scale-under">Underweight<br>&lt; 18.5</span>
+                        <span class="scale-normal">Normal<br>18.5 - 24.9</span>
+                        <span class="scale-over">Overweight<br>25 - 29.9</span>
+                        <span class="scale-obese">Obese<br>&gt; 30</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ahmad Mujahid. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

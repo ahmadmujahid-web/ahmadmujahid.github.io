@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html" class="active">Profile</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="game.html">Interactive</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>My Profile</h1>
+            <p>Know more about my background and skills</p>
+        </section>
+
+        <section class="profile-content">
+            <div class="profile-card">
+                <div class="profile-img-small">
+                    <img src="images/profile.svg" alt="Profile" onerror="this.style.display='none'; this.parentElement.classList.add('no-img')">
+                    <span class="initials-sm">AM</span>
+                </div>
+                <h2>Ahmad Mujahid</h2>
+                <p class="tagline">Electronic Engineering (IoT) Student | Web Developer</p>
+            </div>
+
+            <div class="profile-section">
+                <h2>Career Objective</h2>
+                <p>As an Electronic Engineering (IoT) student at KKTM Petaling Jaya, I aim to apply my knowledge in web development, programming, and IoT systems to create impactful technological solutions. My goal is to become a skilled IoT professional contributing to smart technology innovations.</p>
+            </div>
+
+            <div class="profile-section">
+                <h2>Educational Background</h2>
+                <div class="table-wrapper">
+                    <table class="resume-table">
+                        <thead>
+                            <tr>
+                                <th>Year</th>
+                                <th>Qualification</th>
+                                <th>Institution</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025 - Present</td>
+                                <td>Diploma in Electronic Engineering (IoT)</td>
+                                <td>KKTM Petaling Jaya</td>
+                            </tr>
+                            <tr>
+                                <td>2020 - 2024</td>
+                                <td>SPM</td>
+                                <td>SMK Contoh Jaya</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <span class="skill-name">HTML</span>
+                        <div class="skill-bar"><div class="skill-level" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">CSS</span>
+                        <div class="skill-bar"><div class="skill-level" style="width: 80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar"><div class="skill-level" style="width: 70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <div class="skill-bar"><div class="skill-level" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">IoT Systems</span>
+                        <div class="skill-bar"><div class="skill-level" style="width: 70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">C/C++</span>
+                        <div class="skill-bar"><div class="skill-level" style="width: 60%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <h2>Achievements</h2>
+                <ul class="achievements-list">
+                    <li>Dean's List Award - Semester 1</li>
+                    <li>Completed Web Development Certification</li>
+                    <li>IoT Project Showcase Participant</li>
+                    <li>Python Programming Workshop Certificate</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ahmad Mujahid. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

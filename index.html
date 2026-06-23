@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="game.html">Interactive</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hello, I'm <span class="highlight">Ahmad Mujahid</span></h1>
+                    <p class="subtitle">Electronic Engineering (IoT) Student</p>
+                    <p class="description">
+                        A dedicated Diploma in Electronic Engineering (IoT) student at KKTM Petaling Jaya 
+                        with skills in web development, Python, and IoT systems. Passionate about building 
+                        innovative technology solutions.
+                    </p>
+                    <a href="profile.html" class="btn">View My Profile</a>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-placeholder">
+                        <img src="images/profile.svg" alt="Profile Picture" onerror="this.style.display='none'; document.querySelector('.profile-placeholder').classList.add('no-img')">
+                        <span class="initials">AM</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <h2>At a Glance</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Education</h3>
+                    <p>Diploma in Electronic Engineering (IoT) - KKTM PJ</p>
+                </div>
+                <div class="card">
+                    <h3>Skills</h3>
+                    <p>Python, HTML, CSS, JS, IoT, C/C++</p>
+                </div>
+                <div class="card">
+                    <h3>Goal</h3>
+                    <p>IoT Solutions Architect</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ahmad Mujahid. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
